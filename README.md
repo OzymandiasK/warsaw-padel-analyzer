@@ -80,6 +80,11 @@ warsaw-padel-market-analyzer/
 - [Folium](https://python-visualization.github.io/folium/) - Map visualization
 - [Streamlit-Folium](https://github.com/randyzwitch/streamlit-folium) - Folium integration for Streamlit
 
+## Deployment
+
+This app is ready for deployment on **Streamlit Cloud**.
+See [DEPLOYMENT.md](DEPLOYMENT.md) for a step-by-step guide.
+
 ## License
 
 [MIT License](LICENSE)
